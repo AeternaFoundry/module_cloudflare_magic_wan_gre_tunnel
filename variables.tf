@@ -25,9 +25,11 @@ EOT
     name                     = string
     automatic_return_routing = optional(bool)
     bgp = optional(object({
-      customer_asn   = number
-      extra_prefixes = optional(list(string))
-      md5_key        = optional(string)
+      customer_asn     = number
+      export_filter_id = optional(string)
+      extra_prefixes   = optional(list(string))
+      import_filter_id = optional(string)
+      md5_key          = optional(string)
     }))
     description = optional(string)
     health_check = optional(object({
